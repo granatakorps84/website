@@ -1,0 +1,22 @@
+---
+title: "Media"
+---
+
+- “[*Reading Between the Headlines — Protecting Bank Supervision from Media Influence*](https://www.linkedin.com/pulse/weekend-reading-between-headlines-protecting-bank-supervision-xrr4c/)” (by Erich Hoefer) *Starling Insights*, April 13, 2025
+- “[*Exposure to Cyber Risk and Inadequate Cybersecurity Regulations: Evidence from Municipalities*](https://www.chicagofed.org/publications/chicago-fed-letter/2024/501)” (with I. Ivanov, M. Macchiavelli, and T. Zimmermann) *Chicago Fed Letter*, September 2024
+- “[*What cyberattacks do to municipal issuers’ borrowing costs*](https://www.brookings.edu/articles/what-cyberattacks-do-to-municipal-issuers-borrowing-costs/)” (by Tristan Loa and David Wessel) *Brookings*, August 7, 2024
+- “[*Are Banks’ Operational Risks Significantly Affected by Climate Change?*](https://bpi.com/are-banks-operational-risks-significantly-affected-by-climate-change/)” (by Greg Hopper) *Bank Policy Institute*, January 4, 2024
+- “[*Capital Supports Lending*](https://www.federalreserve.gov/newsevents/speech/barr20231009a.htm)” (Speech by Vice Chair for Supervision Michael S. Barr) *Board of Governors of the Federal Reserve System*, October 9, 2023
+- “[*Fed preps new white paper on cyber incident reporting*](https://www.risk.net/risk-management/7956495/fed-preps-new-white-paper-on-cyber-incident-reporting)” (by Tom Osborn) *Risk.net*, April 14, 2023
+- “[*When the lights go out: why does operational risk matter for financial stability?*](https://bankunderground.co.uk/2022/11/02/when-the-lights-go-out-why-does-operational-risk-matter-for-financial-stability/)” (by Rachel Adeney and Amy Fraser) *Bank Underground*, February 11, 2022
+- “[*Banks and Fed still stuck on cyber loss data sharing*](https://www.risk.net/risk-management/7888736/banks-and-fed-still-stuck-on-cyber-loss-data-sharing)” (by Steve Marlin) *Risk.net*, October 19, 2021
+- “[*Fed may push banks to share cyber loss data*](https://www.risk.net/risk-management/7191036/fed-may-push-banks-to-share-cyber-loss-data)” (by Steve Marlin) *Risk.net*, November 21, 2019
+- “[*Understanding Cyber Risk: Lessons from a Recent Fed Workshop*](https://libertystreeteconomics.newyorkfed.org/2019/05/understanding-cyber-risk-lessons-from-a-recent-fed-workshop/)” (with G. Afonso, P. McLemore, and A. Mihov) *Liberty Street Economics*, Federal Reserve Bank of New York, May 17, 2019
+- “[*Fed preps draft white paper on cyber risk*](https://www.risk.net/risk-management/6533656/fed-preps-draft-white-paper-on-cyber-risk)” (by Steve Marlin) *Risk.net*, April 5, 2019
+- “[*Fed economists float new way to project op risk losses*](https://www.risk.net/risk-management/6280086/economists-float-new-way-to-project-op-risk-losses)” (by Steve Marlin) *Risk.net*, January 10, 2019
+- “[*Coming to Terms with Operational Risk*](https://libertystreeteconomics.newyorkfed.org/2019/01/coming-to-terms-with-operational-risk/)” (with G. Afonso and A. Mihov) *Liberty Street Economics*, Federal Reserve Bank of New York, January 7, 2019
+- “[*Big banks better for customers than small banks? Not necessarily*](https://www.abc.net.au/news/2018-08-16/big-banks-better-for-customers-than-small-banks-not-necessarily/10126828)” (by Elizabeth Sheedy) *ABC News*, August 15, 2018
+- “[*Fed’s Curti: SMA will smooth capital mismatches*](https://www.risk.net/risk-management/5466721/feds-curti-sma-will-smooth-capital-mismatches)” (by Tom Osborn) *Risk.net*, March 22, 2018
+- “[*Cyber security expert issues call to modernise Patriot Act*](https://www.risk.net/risk-management/5464796/cyber-security-expert-issues-call-to-modernise-patriot-act)” (by Dan DeFrancesco) *Risk.net*, March 21, 2018
+- “[*Fed economist advocates combining internal models with SMA*](https://www.risk.net/risk-management/operational-risk/2479772/fed-economist-advocates-combining-internal-models-with-sma)” (by Steve Marlin) *Risk.net*, December 23, 2016
+- “[*Fed paper stirs debate on new operational risk charge*](https://www.risk.net/risk-management/2463009/fed-paper-stirs-debate-on-new-operational-risk-charge)” (by Michael Hegarty) *Risk.net*, June 29, 2016

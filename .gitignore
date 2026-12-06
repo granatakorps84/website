@@ -1,0 +1,5 @@
+/_site/
+/.quarto/
+**/*.quarto_ipynb
+# CV sources and private variants stay out of the repository until one is chosen for the site
+/cv/

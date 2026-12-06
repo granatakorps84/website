@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+
+website:
+  title: "Filippo Curti"
+  site-url: https://www.filippocurti.com
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Journal Publications
+        href: journal-publications.qmd
+      - text: Working Papers
+        href: working-papers.qmd
+      - text: Media
+        href: media.qmd
+  page-footer:
+    center: "© Filippo Curti. The views expressed here are my own and do not necessarily reflect those of the Federal Reserve Bank of Richmond or the Federal Reserve System."
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    link-external-newwindow: true
+    smooth-scroll: true

@@ -1,0 +1,24 @@
+---
+title: "Journal Publications"
+---
+
+## Finance and Economics Journals
+
+- “[*Does Media Sentiment Influence Bank Supervision?*](https://www.sciencedirect.com/science/article/pii/S1572308926000409)” (with D. Aldama-Navarrete, A. Hansen, and S. Kazinnik) *Accepted at Journal of Financial Stability*
+- “[*Catch the Thief! Fraud in the U.S. Banking Industry*](https://academic.oup.com/rcfs/advance-article/doi/10.1093/rcfs/cfaf027/8403761)” (with A. Mihov) *Accepted at The Review of Corporate Financial Studies*
+- “[*Let’s Face It: Quantifying the Impact of Nonverbal Communication in FOMC Press Conferences*](https://www.sciencedirect.com/science/article/pii/S0304393223000740)” (with S. Kazinnik) *Journal of Monetary Economics*, 2023, 139:110–126
+- “[*Workforce Policies and Operational Risk: Evidence from U.S. Banking Organizations*](https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/article/abs/workforce-policies-and-operational-risk-evidence-from-us-bank-holding-companies/B928FF9F4590DDC184653A2EDA548836/)” (with L. Fauver and A. Mihov) *Journal of Financial and Quantitative Analysis*, 2023, 58(7):3085–3120
+- “[*Central Bank Communication and Website Characteristics*](https://www.sciencedirect.com/science/article/pii/S0167268123001701)” (with S. Kazinnik) *Journal of Economic Behavior and Organization*, 2023, 212:1216–1241
+- “[*Are the Largest Banking Organizations Operationally More Risky?*](https://onlinelibrary.wiley.com/doi/10.1111/jmcb.12933)” (with W. Scott Frame and A. Mihov) *Journal of Money, Credit and Banking*, 2022, 54(5):1223–1259
+- “[*Operational Risk is More Systemic than You Think: Evidence from U.S. Bank Holding Companies*](https://www.sciencedirect.com/science/article/pii/S0378426622001996)” (with A. Berger, A. Mihov, and J. Sedunov) *Journal of Banking & Finance*, 2022, 143
+- “[*U.S. Banking Sector Operational Losses and the Macroeconomic Environment*](https://onlinelibrary.wiley.com/doi/full/10.1111/jmcb.12661)” (with A. Abdymomunov and A. Mihov) *Journal of Money, Credit and Banking*, 2020, 52(1):115–144
+- “[*Quantifying and Stress Testing Operational Risk with Peer Banks’ Data*](https://link.springer.com/article/10.1007/s10693-019-00320-w)” (with A. Abdymomunov) *Journal of Financial Services Research*, 2020, 57:287–313
+- “[*Fraud Recovery and the Quality of Country Governance*](https://www.sciencedirect.com/science/article/pii/S0378426617302790)” (with A. Mihov) *Journal of Banking & Finance*, 2018, 87:446–461
+
+## Risk Management and Quantitative Finance Journals
+
+- “[*Improving Data for Managing Cyber Risk and Building Resilience*](https://www.risk.net/node/7962911)” (with B. Alexander, J. Gerlach, and S. Schreft) *Journal of Operational Risk*, 2026, 21(1)
+- “[*Cyber Risk Definition and Classification for Financial Risk Management*](https://www.risk.net/journal-of-operational-risk/7956910/cyber-risk-definition-and-classification-for-financial-risk-management)” (with J. Gerlach, S. Kazinnik, M. Lee, and A. Mihov) *Journal of Operational Risk*, 2023, 18(2)
+- “[*The Information Value of Past Losses in Operational Risk*](https://www.risk.net/journal-of-operational-risk/7956751/the-information-value-of-past-losses-in-operational-risk)” (with M. Migueis) *Journal of Operational Risk*, 2023, 18(2)
+- “[*Benchmarking Operational Risk Stress Testing Models*](https://www.risk.net/journal-of-operational-risk/7659036/benchmarking-operational-risk-stress-testing-models)” (with M. Migueis and R. Stewart) *Journal of Operational Risk*, 2020, 15(2):27–42
+- “[*Approaches to Calculate Tail Quantiles of Compound Distributions*](https://www.risk.net/journal-of-computational-finance/6587941/calculate-tail-quantiles-of-compound-distributions)” (with A. Abdymomunov and H. Kane) *Journal of Computational Finance*, 2019, 22:41–70
