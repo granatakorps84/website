@@ -1,9 +1,24 @@
 ---
-title: "Filippo Curti"
+pagetitle: "Filippo Curti"
 aliases:
   - home.html
+page-layout: full
 ---
+
+::: {.home-grid}
+::: {.home-photo}
+![](images/filippo-curti.jpg){fig-alt="Portrait of Filippo Curti"}
+
+[Curriculum Vitae](https://drive.google.com/file/d/1UbKfFkbIbJNUoKzqwAXw7IQwdJW3XDfT/view?usp=drive_link){.btn .btn-primary}
+
+[Google Scholar](https://scholar.google.com/citations?user=x2iBsOwAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/filippo-curti-b20222118/)
+:::
+
+::: {.home-text}
+## Welcome to my website!
 
 I am a financial economist and senior manager in the [Quantitative Supervision and Research](https://www.richmondfed.org/banking/research_analysis/qsr) group at the [Federal Reserve Bank of Richmond](https://www.richmondfed.org/). Since I started working for the Richmond Fed I have been heavily involved in Operational Risk as modeler, examiner, and advisor for policymakers. I led the Operational Risk Supervisory Modeling Team for several years before joining the Stress Testing Modeling Advisory Group. Currently, my work centers on quantifying the impact of cyber risk at financial institutions as well as supporting the Large Financial Institutions ratings system. My research has been published in top academic and industry journals.
 
 I earned my bachelor’s degree in Finance from Bocconi University, my master’s degree in Actuarial Science from the University of Turin, and my doctoral degree in Finance from the University of Arizona. Prior to joining the University of Arizona I worked for Toro Assicurazioni (now Assicurazioni Generali).
+:::
+:::
