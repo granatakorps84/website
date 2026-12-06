@@ -9,7 +9,7 @@ page-layout: full
 ::: {.home-photo}
 ![](images/filippo-curti.jpg){fig-alt="Portrait of Filippo Curti"}
 
-[Curriculum Vitae](https://drive.google.com/file/d/1UbKfFkbIbJNUoKzqwAXw7IQwdJW3XDfT/view?usp=drive_link){.btn .btn-primary}
+[Curriculum Vitae](files/Filippo_Curti_CV.pdf){.btn .btn-primary}
 
 [Google Scholar](https://scholar.google.com/citations?user=x2iBsOwAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/filippo-curti-b20222118/)
 :::
