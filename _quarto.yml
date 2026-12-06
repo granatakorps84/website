@@ -13,25 +13,24 @@ website:
   navbar:
     logo: images/logo.png
     logo-alt: "FC"
-    left:
+    right:
       - text: Home
         href: index.qmd
       - text: Journal Publications
         href: journal-publications.qmd
-      - text: Working Papers
-        href: working-papers.qmd
       - text: Media
         href: media.qmd
+      - text: Working Papers
+        href: working-papers.qmd
       - text: Google Scholar
         href: https://scholar.google.com/citations?user=x2iBsOwAAAAJ&hl=en
       - text: CV
         href: files/Filippo_Curti_CV.pdf
-  page-footer:
-    center: "© Filippo Curti"
 
 format:
   html:
     theme: [cosmo, styles.scss]
     toc: false
+    page-layout: full
     link-external-newwindow: true
     smooth-scroll: true
