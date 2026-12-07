@@ -48,7 +48,18 @@ main li { margin-bottom: 0.9rem; line-height: 1.35; font-size: 0.9rem; color: rg
 .home-side .linkedin { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: #2867b2; color: #fff; text-decoration: none; font-size: 0.95rem; }
 @media (max-width: 800px) {
   .home-grid { grid-template-columns: 1fr; gap: 1.5rem; }
-  .home-side { order: -1; }
   .home-side img { max-width: 230px; }
   main ul { padding-left: 1.4rem; }
+}
+
+// phones and narrow windows: the menu slides in from the left, as on the previous site
+@media (max-width: 991.98px) {
+  .navbar .navbar-toggler { position: relative; z-index: 1060; }
+  .navbar .navbar-collapse {
+    position: fixed; top: 0; left: 0; bottom: 0; width: 270px; max-width: 80vw; height: 100vh !important;
+    display: block !important; background: #fff; padding: 4.2rem 1.2rem 1rem 1.2rem; overflow-y: auto; z-index: 1050;
+    transform: translateX(-110%); transition: transform 0.25s ease !important;
+  }
+  .navbar .navbar-toggler[aria-expanded="true"] ~ .navbar-collapse { transform: none; box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.35); }
+  .navbar .navbar-collapse .nav-link { padding: 0.65rem 0.4rem !important; }
 }
